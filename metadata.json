@@ -1,0 +1,11 @@
+{
+  "name": "MedExplain",
+  "description": "Accessible medication scanner, 4th-grade simplifier, voice companion, and clinical conflict checker for seniors, caregivers, and family doctors.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
